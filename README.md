@@ -41,7 +41,7 @@ GitHub Copilot then automatically discovers the agents under **Copilot Chat → 
 
 ### Prerequisites
 - JDK 25
-- Gradle 9.7.1 (the committed wrapper downloads it automatically)
+- Gradle 9.9.4 (the committed wrapper downloads it automatically)
 
 ### Common tasks
 
